@@ -13,7 +13,7 @@ colorlog = "^6.9.0"
 ruff = "^0.12.5"
 pyasic = "^0.75.0"
 setuptools = "^80.9.0"
-pre-commit = "^4.2.0"
+pre-commit = "^4.3.0"
 
 
 [build-system]
